@@ -1,0 +1,61 @@
+body {
+    background: linear-gradient(to right, #27d7ee, #ffffff);
+    align-content: center;
+    justify-items: center;
+}
+main {
+    width: 450px;
+    height: 450px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.tarjeta {
+    margin: auto;
+    width: 450px;
+    height: 550px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    border: 1px solid #000000;
+}
+.banner {
+    background-image: url(689e0a5286de8_450.webp);
+    background-size: cover;
+    width: 450px;
+    height: 200px;
+    top: 0px;
+    border-radius: 10px 10px 0px 0px;
+}
+.circulo {
+    background-image: url(descarga.jpg);
+    background-size: cover;
+    width: 100px;
+    height: 100px;
+    top: 0px;
+    border: 1px solid #000000;
+    border-radius: 100px;
+    position: absolute;
+    top: 150px;
+    left: 630px;
+}
+.info {
+    padding-top: 10%;
+    align-items: center;
+    text-align: center;
+}
+.troilo {
+    text-align: center;
+    padding-top: 10%;
+    align-items: center;
+}
+.links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    margin-top: auto;
+    align-items: center;
+    padding: 5px;
+    width: 30px;
+    height: 30px;
+}
